@@ -1,0 +1,8 @@
+{
+  "name": "csv-cockpit",
+  "version": "0.1.0",
+  "description": "csv Studio Cockpit: Sicherungs-Wächter, DSGVO-Wächter und Git-Leitplanken für jede Claude-Code-Session",
+  "author": {
+    "name": "csv Studio"
+  }
+}

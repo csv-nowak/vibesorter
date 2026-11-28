@@ -1,0 +1,10 @@
+{
+  "dsgvo": {
+    "enabled": true,
+    "allowHosts": [],
+    "allowServices": []
+  },
+  "git": {
+    "protectedBranches": ["main", "master", "production", "live"]
+  }
+}
